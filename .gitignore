@@ -18,3 +18,9 @@ __pycache__/
 # 系统文件
 .DS_Store
 Thumbs.db
+
+# 打包临时目录
+free-pack/
+paid-pack/
+premium-pack/
+
