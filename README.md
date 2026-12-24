@@ -1,8 +1,13 @@
 # 治愈系田园奇幻像素素材库
+### Cozy Fantasy Pixel Art Asset Library
 
 > 给「用 AI 做游戏的人」的开箱即用成套像素 RPG 素材 —— 角色、怪物、场景、图标、UI 成套搭配，画风统一，直接进引擎。
+>
+> Open-and-use pixel RPG assets for people building games with AI — characters, monsters, tilesets, icons and UI in one consistent style, ready for your engine.
 
 一套 **16-bit · 治愈系田园奇幻** 风格的像素素材。区别于市面常见的「黑暗地牢 / 血腥怪物」像素包，走温暖、自然、低龄友好的路线。
+
+A **16-bit cozy fantasy** pixel art pack — warm, natural and kid-friendly, unlike the usual dark-dungeon or gory-monster pixel packs.
 
 ---
 
