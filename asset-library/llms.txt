@@ -1,0 +1,27 @@
+# 治愈系田园奇幻像素素材库
+
+一套面向低龄/年轻玩家的治愈系田园奇幻像素 RPG 素材（16-bit，16x16 网格，32 色暖色板）。
+可商用（用于游戏项目），禁止转售素材本身，无需署名。
+
+## 可用工具
+
+- search_assets(query, category, tag)：按关键词/分类/标签搜索素材，返回匹配列表。
+- get_asset(asset_id)：获取单个素材详情，返回文件绝对路径 absolute_path。
+- list_categories()：列出分类及数量。
+- get_license()：返回授权条款。
+
+## 素材分类
+
+- character：角色精灵（草帽农夫四方向行走）
+- tileset：地面纹理（草地/泥土/水面）
+- icons：物品图标（木材/钥匙/图标集）
+- building：建筑（小屋）
+- decor：装饰（树木/灌木/花丛）
+- ui：UI 元素（按钮/对话框/血条）
+- preview：风格基准图
+
+## 用法示例
+
+- 找草地 tile：search_assets(query="草地")
+- 找所有图标：search_assets(category="icons")
+- 取角色文件：get_asset(asset_id="character_farmer")，再读 absolute_path 复制到项目。
