@@ -8,7 +8,13 @@
       "id": "character_farmer",
       "name": "草帽农夫 四方向行走",
       "category": "character",
-      "tags": ["farmer", "character", "sprite", "walking", "rpg"],
+      "tags": [
+        "farmer",
+        "character",
+        "sprite",
+        "walking",
+        "rpg"
+      ],
       "file": "assets/character/farmer_spritesheet.png",
       "size": "1024x1024",
       "format": "png",
@@ -19,7 +25,13 @@
       "id": "iconset_full",
       "name": "物品图标集",
       "category": "icons",
-      "tags": ["icons", "items", "potion", "coin", "gem"],
+      "tags": [
+        "icons",
+        "items",
+        "potion",
+        "coin",
+        "gem"
+      ],
       "file": "assets/icons/iconset_full.png",
       "size": "1024x1024",
       "format": "png",
@@ -30,7 +42,12 @@
       "id": "icon_log",
       "name": "木材图标",
       "category": "icons",
-      "tags": ["icon", "log", "wood", "material"],
+      "tags": [
+        "icon",
+        "log",
+        "wood",
+        "material"
+      ],
       "file": "assets/icons/icon_log.png",
       "size": "1024x1024",
       "format": "png",
@@ -41,7 +58,11 @@
       "id": "icon_key",
       "name": "钥匙图标",
       "category": "icons",
-      "tags": ["icon", "key", "item"],
+      "tags": [
+        "icon",
+        "key",
+        "item"
+      ],
       "file": "assets/icons/icon_key.png",
       "size": "1024x1024",
       "format": "png",
@@ -52,7 +73,13 @@
       "id": "tileset_grass",
       "name": "草地 tile",
       "category": "tileset",
-      "tags": ["grass", "tile", "ground", "seamless", "map"],
+      "tags": [
+        "grass",
+        "tile",
+        "ground",
+        "seamless",
+        "map"
+      ],
       "file": "assets/tileset/grass.png",
       "size": "1024x1024",
       "format": "png",
@@ -63,7 +90,13 @@
       "id": "tileset_dirt",
       "name": "泥土路径 tile",
       "category": "tileset",
-      "tags": ["dirt", "path", "tile", "ground", "map"],
+      "tags": [
+        "dirt",
+        "path",
+        "tile",
+        "ground",
+        "map"
+      ],
       "file": "assets/tileset/dirt.png",
       "size": "1024x1024",
       "format": "png",
@@ -74,7 +107,12 @@
       "id": "tileset_water",
       "name": "水面 tile",
       "category": "tileset",
-      "tags": ["water", "pond", "tile", "map"],
+      "tags": [
+        "water",
+        "pond",
+        "tile",
+        "map"
+      ],
       "file": "assets/tileset/water.png",
       "size": "1024x1024",
       "format": "png",
@@ -85,7 +123,12 @@
       "id": "building_cottage",
       "name": "小屋建筑",
       "category": "building",
-      "tags": ["cottage", "house", "building", "village"],
+      "tags": [
+        "cottage",
+        "house",
+        "building",
+        "village"
+      ],
       "file": "assets/building/cottage.png",
       "size": "1024x1024",
       "format": "png",
@@ -96,7 +139,13 @@
       "id": "decor_trees",
       "name": "树木装饰",
       "category": "decor",
-      "tags": ["tree", "bush", "flower", "decor", "nature"],
+      "tags": [
+        "tree",
+        "bush",
+        "flower",
+        "decor",
+        "nature"
+      ],
       "file": "assets/decor/trees.png",
       "size": "1024x1024",
       "format": "png",
@@ -107,7 +156,13 @@
       "id": "ui_kit",
       "name": "UI 套件",
       "category": "ui",
-      "tags": ["ui", "button", "dialog", "healthbar", "hud"],
+      "tags": [
+        "ui",
+        "button",
+        "dialog",
+        "healthbar",
+        "hud"
+      ],
       "file": "assets/ui/ui_kit.png",
       "size": "1024x1024",
       "format": "png",
@@ -118,7 +173,12 @@
       "id": "style_reference",
       "name": "风格基准图",
       "category": "preview",
-      "tags": ["reference", "style", "mockup", "cozy"],
+      "tags": [
+        "reference",
+        "style",
+        "mockup",
+        "cozy"
+      ],
       "file": "assets/preview/style_reference.png",
       "size": "1024x1024",
       "format": "png",
@@ -129,7 +189,12 @@
       "id": "monster_slime",
       "name": "史莱姆",
       "category": "monsters",
-      "tags": ["slime", "monster", "enemy", "cute"],
+      "tags": [
+        "slime",
+        "monster",
+        "enemy",
+        "cute"
+      ],
       "file": "assets/monsters/slime.png",
       "size": "1024x1024",
       "format": "png",
@@ -140,7 +205,12 @@
       "id": "monster_treant",
       "name": "树精 Boss",
       "category": "monsters",
-      "tags": ["treant", "boss", "monster", "tree"],
+      "tags": [
+        "treant",
+        "boss",
+        "monster",
+        "tree"
+      ],
       "file": "assets/monsters/treant_boss.png",
       "size": "1024x1024",
       "format": "png",
@@ -151,7 +221,13 @@
       "id": "tileset_dungeon_stone",
       "name": "地牢石板地面",
       "category": "tileset",
-      "tags": ["dungeon", "stone", "floor", "tile", "seamless"],
+      "tags": [
+        "dungeon",
+        "stone",
+        "floor",
+        "tile",
+        "seamless"
+      ],
       "file": "assets/tileset/dungeon_stone_floor.png",
       "size": "1024x1024",
       "format": "png",
@@ -162,7 +238,13 @@
       "id": "tileset_wooden_floor",
       "name": "室内木地板",
       "category": "tileset",
-      "tags": ["interior", "wooden", "floor", "tile", "seamless"],
+      "tags": [
+        "interior",
+        "wooden",
+        "floor",
+        "tile",
+        "seamless"
+      ],
       "file": "assets/tileset/wooden_floor.png",
       "size": "1024x1024",
       "format": "png",
@@ -173,7 +255,12 @@
       "id": "npc_elder",
       "name": "村长",
       "category": "npc",
-      "tags": ["npc", "elder", "character", "villager"],
+      "tags": [
+        "npc",
+        "elder",
+        "character",
+        "villager"
+      ],
       "file": "assets/npc/elder.png",
       "size": "1024x1024",
       "format": "png",
@@ -184,7 +271,12 @@
       "id": "npc_blacksmith",
       "name": "铁匠",
       "category": "npc",
-      "tags": ["npc", "blacksmith", "character", "villager"],
+      "tags": [
+        "npc",
+        "blacksmith",
+        "character",
+        "villager"
+      ],
       "file": "assets/npc/blacksmith.png",
       "size": "1024x1024",
       "format": "png",
@@ -195,7 +287,12 @@
       "id": "npc_merchant",
       "name": "女商人",
       "category": "npc",
-      "tags": ["npc", "merchant", "character", "villager"],
+      "tags": [
+        "npc",
+        "merchant",
+        "character",
+        "villager"
+      ],
       "file": "assets/npc/merchant.png",
       "size": "1024x1024",
       "format": "png",
@@ -206,7 +303,12 @@
       "id": "npc_farmwife",
       "name": "农妇",
       "category": "npc",
-      "tags": ["npc", "farmwife", "character", "villager"],
+      "tags": [
+        "npc",
+        "farmwife",
+        "character",
+        "villager"
+      ],
       "file": "assets/npc/farmwife.png",
       "size": "1024x1024",
       "format": "png",
@@ -217,7 +319,12 @@
       "id": "monster_boar",
       "name": "野猪",
       "category": "monsters",
-      "tags": ["boar", "monster", "enemy", "cute"],
+      "tags": [
+        "boar",
+        "monster",
+        "enemy",
+        "cute"
+      ],
       "file": "assets/monsters/boar.png",
       "size": "1024x1024",
       "format": "png",
@@ -228,7 +335,12 @@
       "id": "monster_mushroom",
       "name": "蘑菇怪",
       "category": "monsters",
-      "tags": ["mushroom", "monster", "enemy", "cute"],
+      "tags": [
+        "mushroom",
+        "monster",
+        "enemy",
+        "cute"
+      ],
       "file": "assets/monsters/mushroom.png",
       "size": "1024x1024",
       "format": "png",
@@ -239,7 +351,12 @@
       "id": "monster_bat",
       "name": "蝙蝠",
       "category": "monsters",
-      "tags": ["bat", "monster", "enemy", "cute"],
+      "tags": [
+        "bat",
+        "monster",
+        "enemy",
+        "cute"
+      ],
       "file": "assets/monsters/bat.png",
       "size": "1024x1024",
       "format": "png",
@@ -250,7 +367,12 @@
       "id": "monster_wolf",
       "name": "狼",
       "category": "monsters",
-      "tags": ["wolf", "monster", "enemy", "cute"],
+      "tags": [
+        "wolf",
+        "monster",
+        "enemy",
+        "cute"
+      ],
       "file": "assets/monsters/wolf.png",
       "size": "1024x1024",
       "format": "png",
@@ -261,7 +383,12 @@
       "id": "monster_rock_golem",
       "name": "石头人",
       "category": "monsters",
-      "tags": ["golem", "monster", "enemy", "cute"],
+      "tags": [
+        "golem",
+        "monster",
+        "enemy",
+        "cute"
+      ],
       "file": "assets/monsters/rock_golem.png",
       "size": "1024x1024",
       "format": "png",
@@ -272,7 +399,12 @@
       "id": "monster_stone_giant",
       "name": "石头巨人 Boss",
       "category": "monsters",
-      "tags": ["giant", "boss", "monster", "stone"],
+      "tags": [
+        "giant",
+        "boss",
+        "monster",
+        "stone"
+      ],
       "file": "assets/monsters/stone_giant_boss.png",
       "size": "1024x1024",
       "format": "png",
@@ -283,7 +415,13 @@
       "id": "tileset_dungeon_brick",
       "name": "地牢砖块地面",
       "category": "tileset",
-      "tags": ["dungeon", "brick", "floor", "tile", "seamless"],
+      "tags": [
+        "dungeon",
+        "brick",
+        "floor",
+        "tile",
+        "seamless"
+      ],
       "file": "assets/tileset/dungeon_brick_floor.png",
       "size": "1024x1024",
       "format": "png",
@@ -294,7 +432,13 @@
       "id": "tileset_ceramic",
       "name": "室内地砖",
       "category": "tileset",
-      "tags": ["interior", "ceramic", "tile", "floor", "seamless"],
+      "tags": [
+        "interior",
+        "ceramic",
+        "tile",
+        "floor",
+        "seamless"
+      ],
       "file": "assets/tileset/ceramic_floor.png",
       "size": "1024x1024",
       "format": "png",
@@ -305,7 +449,12 @@
       "id": "character_farmgirl",
       "name": "农场女孩",
       "category": "character",
-      "tags": ["farmgirl", "character", "sprite", "walking"],
+      "tags": [
+        "farmgirl",
+        "character",
+        "sprite",
+        "walking"
+      ],
       "file": "assets/character/farmgirl_spritesheet.png",
       "size": "1024x1024",
       "format": "png",
@@ -316,7 +465,11 @@
       "id": "decor_fence",
       "name": "栅栏",
       "category": "decor",
-      "tags": ["fence", "decor", "wooden"],
+      "tags": [
+        "fence",
+        "decor",
+        "wooden"
+      ],
       "file": "assets/decor/fence.png",
       "size": "1024x1024",
       "format": "png",
@@ -327,7 +480,11 @@
       "id": "decor_rocks",
       "name": "石头",
       "category": "decor",
-      "tags": ["rock", "decor", "stone"],
+      "tags": [
+        "rock",
+        "decor",
+        "stone"
+      ],
       "file": "assets/decor/rocks.png",
       "size": "1024x1024",
       "format": "png",
@@ -338,7 +495,11 @@
       "id": "decor_crate",
       "name": "木箱",
       "category": "decor",
-      "tags": ["crate", "decor", "wooden"],
+      "tags": [
+        "crate",
+        "decor",
+        "wooden"
+      ],
       "file": "assets/decor/crate.png",
       "size": "1024x1024",
       "format": "png",
@@ -349,7 +510,11 @@
       "id": "decor_barrel",
       "name": "木桶",
       "category": "decor",
-      "tags": ["barrel", "decor", "wooden"],
+      "tags": [
+        "barrel",
+        "decor",
+        "wooden"
+      ],
       "file": "assets/decor/barrel.png",
       "size": "1024x1024",
       "format": "png",
@@ -360,12 +525,1656 @@
       "id": "tileset_stone_path",
       "name": "石路地面",
       "category": "tileset",
-      "tags": ["stone", "path", "tile", "ground", "seamless"],
+      "tags": [
+        "stone",
+        "path",
+        "tile",
+        "ground",
+        "seamless"
+      ],
       "file": "assets/tileset/stone_path.png",
       "size": "1024x1024",
       "format": "png",
       "tier": "free",
       "description": "石路地面无缝纹理"
+    },
+    {
+      "id": "icon_bread",
+      "name": "面包",
+      "category": "icons",
+      "tags": [
+        "bread",
+        "icon"
+      ],
+      "file": "assets/icons/icon_bread.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "free",
+      "description": "像素图标：面包"
+    },
+    {
+      "id": "icon_apple",
+      "name": "苹果",
+      "category": "icons",
+      "tags": [
+        "apple",
+        "icon"
+      ],
+      "file": "assets/icons/icon_apple.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "free",
+      "description": "像素图标：苹果"
+    },
+    {
+      "id": "icon_cheese",
+      "name": "奶酪",
+      "category": "icons",
+      "tags": [
+        "cheese",
+        "icon"
+      ],
+      "file": "assets/icons/icon_cheese.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "free",
+      "description": "像素图标：奶酪"
+    },
+    {
+      "id": "icon_egg",
+      "name": "鸡蛋",
+      "category": "icons",
+      "tags": [
+        "egg",
+        "icon"
+      ],
+      "file": "assets/icons/icon_egg.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "free",
+      "description": "像素图标：鸡蛋"
+    },
+    {
+      "id": "icon_fish",
+      "name": "鱼",
+      "category": "icons",
+      "tags": [
+        "fish",
+        "icon"
+      ],
+      "file": "assets/icons/icon_fish.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "free",
+      "description": "像素图标：鱼"
+    },
+    {
+      "id": "icon_mushroom",
+      "name": "蘑菇",
+      "category": "icons",
+      "tags": [
+        "mushroom",
+        "icon"
+      ],
+      "file": "assets/icons/icon_mushroom.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "free",
+      "description": "像素图标：蘑菇"
+    },
+    {
+      "id": "icon_carrot",
+      "name": "胡萝卜",
+      "category": "icons",
+      "tags": [
+        "carrot",
+        "icon"
+      ],
+      "file": "assets/icons/icon_carrot.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "free",
+      "description": "像素图标：胡萝卜"
+    },
+    {
+      "id": "icon_pumpkin",
+      "name": "南瓜",
+      "category": "icons",
+      "tags": [
+        "pumpkin",
+        "icon"
+      ],
+      "file": "assets/icons/icon_pumpkin.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "free",
+      "description": "像素图标：南瓜"
+    },
+    {
+      "id": "icon_berries",
+      "name": "浆果",
+      "category": "icons",
+      "tags": [
+        "berries",
+        "icon"
+      ],
+      "file": "assets/icons/icon_berries.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "free",
+      "description": "像素图标：浆果"
+    },
+    {
+      "id": "icon_honey",
+      "name": "蜂蜜",
+      "category": "icons",
+      "tags": [
+        "honey",
+        "icon"
+      ],
+      "file": "assets/icons/icon_honey.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "free",
+      "description": "像素图标：蜂蜜"
+    },
+    {
+      "id": "icon_cake",
+      "name": "蛋糕",
+      "category": "icons",
+      "tags": [
+        "cake",
+        "icon"
+      ],
+      "file": "assets/icons/icon_cake.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "free",
+      "description": "像素图标：蛋糕"
+    },
+    {
+      "id": "icon_cookie",
+      "name": "饼干",
+      "category": "icons",
+      "tags": [
+        "cookie",
+        "icon"
+      ],
+      "file": "assets/icons/icon_cookie.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "free",
+      "description": "像素图标：饼干"
+    },
+    {
+      "id": "icon_meat",
+      "name": "肉",
+      "category": "icons",
+      "tags": [
+        "meat",
+        "icon"
+      ],
+      "file": "assets/icons/icon_meat.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "free",
+      "description": "像素图标：肉"
+    },
+    {
+      "id": "icon_soup",
+      "name": "汤",
+      "category": "icons",
+      "tags": [
+        "soup",
+        "icon"
+      ],
+      "file": "assets/icons/icon_soup.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "free",
+      "description": "像素图标：汤"
+    },
+    {
+      "id": "icon_milk",
+      "name": "牛奶",
+      "category": "icons",
+      "tags": [
+        "milk",
+        "icon"
+      ],
+      "file": "assets/icons/icon_milk.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "free",
+      "description": "像素图标：牛奶"
+    },
+    {
+      "id": "icon_corn",
+      "name": "玉米",
+      "category": "icons",
+      "tags": [
+        "corn",
+        "icon"
+      ],
+      "file": "assets/icons/icon_corn.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "free",
+      "description": "像素图标：玉米"
+    },
+    {
+      "id": "icon_wood",
+      "name": "木材",
+      "category": "icons",
+      "tags": [
+        "wood",
+        "icon"
+      ],
+      "file": "assets/icons/icon_wood.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "free",
+      "description": "像素图标：木材"
+    },
+    {
+      "id": "icon_iron_ore",
+      "name": "铁矿石",
+      "category": "icons",
+      "tags": [
+        "iron_ore",
+        "icon"
+      ],
+      "file": "assets/icons/icon_iron_ore.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "free",
+      "description": "像素图标：铁矿石"
+    },
+    {
+      "id": "icon_stone",
+      "name": "石头",
+      "category": "icons",
+      "tags": [
+        "stone",
+        "icon"
+      ],
+      "file": "assets/icons/icon_stone.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "free",
+      "description": "像素图标：石头"
+    },
+    {
+      "id": "icon_coal",
+      "name": "煤炭",
+      "category": "icons",
+      "tags": [
+        "coal",
+        "icon"
+      ],
+      "file": "assets/icons/icon_coal.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "free",
+      "description": "像素图标：煤炭"
+    },
+    {
+      "id": "icon_gold_ore",
+      "name": "金矿石",
+      "category": "icons",
+      "tags": [
+        "gold_ore",
+        "icon"
+      ],
+      "file": "assets/icons/icon_gold_ore.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "paid",
+      "description": "像素图标：金矿石"
+    },
+    {
+      "id": "icon_silver_ore",
+      "name": "银矿石",
+      "category": "icons",
+      "tags": [
+        "silver_ore",
+        "icon"
+      ],
+      "file": "assets/icons/icon_silver_ore.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "paid",
+      "description": "像素图标：银矿石"
+    },
+    {
+      "id": "icon_copper_ore",
+      "name": "铜矿石",
+      "category": "icons",
+      "tags": [
+        "copper_ore",
+        "icon"
+      ],
+      "file": "assets/icons/icon_copper_ore.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "paid",
+      "description": "像素图标：铜矿石"
+    },
+    {
+      "id": "icon_crystal",
+      "name": "水晶",
+      "category": "icons",
+      "tags": [
+        "crystal",
+        "icon"
+      ],
+      "file": "assets/icons/icon_crystal.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "paid",
+      "description": "像素图标：水晶"
+    },
+    {
+      "id": "icon_ruby",
+      "name": "红宝石",
+      "category": "icons",
+      "tags": [
+        "ruby",
+        "icon"
+      ],
+      "file": "assets/icons/icon_ruby.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "paid",
+      "description": "像素图标：红宝石"
+    },
+    {
+      "id": "icon_sapphire",
+      "name": "蓝宝石",
+      "category": "icons",
+      "tags": [
+        "sapphire",
+        "icon"
+      ],
+      "file": "assets/icons/icon_sapphire.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "paid",
+      "description": "像素图标：蓝宝石"
+    },
+    {
+      "id": "icon_emerald",
+      "name": "绿宝石",
+      "category": "icons",
+      "tags": [
+        "emerald",
+        "icon"
+      ],
+      "file": "assets/icons/icon_emerald.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "paid",
+      "description": "像素图标：绿宝石"
+    },
+    {
+      "id": "icon_diamond",
+      "name": "钻石",
+      "category": "icons",
+      "tags": [
+        "diamond",
+        "icon"
+      ],
+      "file": "assets/icons/icon_diamond.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "paid",
+      "description": "像素图标：钻石"
+    },
+    {
+      "id": "icon_leather",
+      "name": "皮革",
+      "category": "icons",
+      "tags": [
+        "leather",
+        "icon"
+      ],
+      "file": "assets/icons/icon_leather.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "paid",
+      "description": "像素图标：皮革"
+    },
+    {
+      "id": "icon_cloth",
+      "name": "布料",
+      "category": "icons",
+      "tags": [
+        "cloth",
+        "icon"
+      ],
+      "file": "assets/icons/icon_cloth.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "paid",
+      "description": "像素图标：布料"
+    },
+    {
+      "id": "icon_wool",
+      "name": "羊毛",
+      "category": "icons",
+      "tags": [
+        "wool",
+        "icon"
+      ],
+      "file": "assets/icons/icon_wool.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "paid",
+      "description": "像素图标：羊毛"
+    },
+    {
+      "id": "icon_silk",
+      "name": "丝绸",
+      "category": "icons",
+      "tags": [
+        "silk",
+        "icon"
+      ],
+      "file": "assets/icons/icon_silk.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "paid",
+      "description": "像素图标：丝绸"
+    },
+    {
+      "id": "icon_iron_sword",
+      "name": "铁剑",
+      "category": "icons",
+      "tags": [
+        "iron_sword",
+        "icon"
+      ],
+      "file": "assets/icons/icon_iron_sword.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "paid",
+      "description": "像素图标：铁剑"
+    },
+    {
+      "id": "icon_wooden_sword",
+      "name": "木剑",
+      "category": "icons",
+      "tags": [
+        "wooden_sword",
+        "icon"
+      ],
+      "file": "assets/icons/icon_wooden_sword.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "paid",
+      "description": "像素图标：木剑"
+    },
+    {
+      "id": "icon_steel_sword",
+      "name": "钢剑",
+      "category": "icons",
+      "tags": [
+        "steel_sword",
+        "icon"
+      ],
+      "file": "assets/icons/icon_steel_sword.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "paid",
+      "description": "像素图标：钢剑"
+    },
+    {
+      "id": "icon_longsword",
+      "name": "长剑",
+      "category": "icons",
+      "tags": [
+        "longsword",
+        "icon"
+      ],
+      "file": "assets/icons/icon_longsword.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "paid",
+      "description": "像素图标：长剑"
+    },
+    {
+      "id": "icon_dagger",
+      "name": "匕首",
+      "category": "icons",
+      "tags": [
+        "dagger",
+        "icon"
+      ],
+      "file": "assets/icons/icon_dagger.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "paid",
+      "description": "像素图标：匕首"
+    },
+    {
+      "id": "icon_axe",
+      "name": "斧",
+      "category": "icons",
+      "tags": [
+        "axe",
+        "icon"
+      ],
+      "file": "assets/icons/icon_axe.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "paid",
+      "description": "像素图标：斧"
+    },
+    {
+      "id": "icon_battle_axe",
+      "name": "战斧",
+      "category": "icons",
+      "tags": [
+        "battle_axe",
+        "icon"
+      ],
+      "file": "assets/icons/icon_battle_axe.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "paid",
+      "description": "像素图标：战斧"
+    },
+    {
+      "id": "icon_spear",
+      "name": "长矛",
+      "category": "icons",
+      "tags": [
+        "spear",
+        "icon"
+      ],
+      "file": "assets/icons/icon_spear.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "paid",
+      "description": "像素图标：长矛"
+    },
+    {
+      "id": "icon_bow",
+      "name": "弓",
+      "category": "icons",
+      "tags": [
+        "bow",
+        "icon"
+      ],
+      "file": "assets/icons/icon_bow.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "paid",
+      "description": "像素图标：弓"
+    },
+    {
+      "id": "icon_crossbow",
+      "name": "弩",
+      "category": "icons",
+      "tags": [
+        "crossbow",
+        "icon"
+      ],
+      "file": "assets/icons/icon_crossbow.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "paid",
+      "description": "像素图标：弩"
+    },
+    {
+      "id": "icon_arrow",
+      "name": "箭",
+      "category": "icons",
+      "tags": [
+        "arrow",
+        "icon"
+      ],
+      "file": "assets/icons/icon_arrow.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "paid",
+      "description": "像素图标：箭"
+    },
+    {
+      "id": "icon_hammer",
+      "name": "锤子",
+      "category": "icons",
+      "tags": [
+        "hammer",
+        "icon"
+      ],
+      "file": "assets/icons/icon_hammer.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "paid",
+      "description": "像素图标：锤子"
+    },
+    {
+      "id": "icon_warhammer",
+      "name": "战锤",
+      "category": "icons",
+      "tags": [
+        "warhammer",
+        "icon"
+      ],
+      "file": "assets/icons/icon_warhammer.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "paid",
+      "description": "像素图标：战锤"
+    },
+    {
+      "id": "icon_staff",
+      "name": "法杖",
+      "category": "icons",
+      "tags": [
+        "staff",
+        "icon"
+      ],
+      "file": "assets/icons/icon_staff.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "paid",
+      "description": "像素图标：法杖"
+    },
+    {
+      "id": "icon_wand",
+      "name": "魔杖",
+      "category": "icons",
+      "tags": [
+        "wand",
+        "icon"
+      ],
+      "file": "assets/icons/icon_wand.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "paid",
+      "description": "像素图标：魔杖"
+    },
+    {
+      "id": "icon_scythe",
+      "name": "镰刀",
+      "category": "icons",
+      "tags": [
+        "scythe",
+        "icon"
+      ],
+      "file": "assets/icons/icon_scythe.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "paid",
+      "description": "像素图标：镰刀"
+    },
+    {
+      "id": "icon_wooden_shield",
+      "name": "木盾",
+      "category": "icons",
+      "tags": [
+        "wooden_shield",
+        "icon"
+      ],
+      "file": "assets/icons/icon_wooden_shield.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "paid",
+      "description": "像素图标：木盾"
+    },
+    {
+      "id": "icon_iron_shield",
+      "name": "铁盾",
+      "category": "icons",
+      "tags": [
+        "iron_shield",
+        "icon"
+      ],
+      "file": "assets/icons/icon_iron_shield.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "paid",
+      "description": "像素图标：铁盾"
+    },
+    {
+      "id": "icon_steel_shield",
+      "name": "钢盾",
+      "category": "icons",
+      "tags": [
+        "steel_shield",
+        "icon"
+      ],
+      "file": "assets/icons/icon_steel_shield.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "paid",
+      "description": "像素图标：钢盾"
+    },
+    {
+      "id": "icon_helmet",
+      "name": "头盔",
+      "category": "icons",
+      "tags": [
+        "helmet",
+        "icon"
+      ],
+      "file": "assets/icons/icon_helmet.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "paid",
+      "description": "像素图标：头盔"
+    },
+    {
+      "id": "icon_iron_helmet",
+      "name": "铁盔",
+      "category": "icons",
+      "tags": [
+        "iron_helmet",
+        "icon"
+      ],
+      "file": "assets/icons/icon_iron_helmet.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "paid",
+      "description": "像素图标：铁盔"
+    },
+    {
+      "id": "icon_armor",
+      "name": "铠甲",
+      "category": "icons",
+      "tags": [
+        "armor",
+        "icon"
+      ],
+      "file": "assets/icons/icon_armor.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "paid",
+      "description": "像素图标：铠甲"
+    },
+    {
+      "id": "icon_leather_armor",
+      "name": "皮甲",
+      "category": "icons",
+      "tags": [
+        "leather_armor",
+        "icon"
+      ],
+      "file": "assets/icons/icon_leather_armor.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "paid",
+      "description": "像素图标：皮甲"
+    },
+    {
+      "id": "icon_chainmail",
+      "name": "锁甲",
+      "category": "icons",
+      "tags": [
+        "chainmail",
+        "icon"
+      ],
+      "file": "assets/icons/icon_chainmail.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "paid",
+      "description": "像素图标：锁甲"
+    },
+    {
+      "id": "icon_boots",
+      "name": "靴子",
+      "category": "icons",
+      "tags": [
+        "boots",
+        "icon"
+      ],
+      "file": "assets/icons/icon_boots.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "paid",
+      "description": "像素图标：靴子"
+    },
+    {
+      "id": "icon_gloves",
+      "name": "手套",
+      "category": "icons",
+      "tags": [
+        "gloves",
+        "icon"
+      ],
+      "file": "assets/icons/icon_gloves.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "paid",
+      "description": "像素图标：手套"
+    },
+    {
+      "id": "icon_cloak",
+      "name": "斗篷",
+      "category": "icons",
+      "tags": [
+        "cloak",
+        "icon"
+      ],
+      "file": "assets/icons/icon_cloak.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "paid",
+      "description": "像素图标：斗篷"
+    },
+    {
+      "id": "icon_ring",
+      "name": "戒指",
+      "category": "icons",
+      "tags": [
+        "ring",
+        "icon"
+      ],
+      "file": "assets/icons/icon_ring.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "paid",
+      "description": "像素图标：戒指"
+    },
+    {
+      "id": "icon_necklace",
+      "name": "项链",
+      "category": "icons",
+      "tags": [
+        "necklace",
+        "icon"
+      ],
+      "file": "assets/icons/icon_necklace.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "paid",
+      "description": "像素图标：项链"
+    },
+    {
+      "id": "icon_amulet",
+      "name": "护身符",
+      "category": "icons",
+      "tags": [
+        "amulet",
+        "icon"
+      ],
+      "file": "assets/icons/icon_amulet.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "paid",
+      "description": "像素图标：护身符"
+    },
+    {
+      "id": "icon_belt",
+      "name": "腰带",
+      "category": "icons",
+      "tags": [
+        "belt",
+        "icon"
+      ],
+      "file": "assets/icons/icon_belt.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "paid",
+      "description": "像素图标：腰带"
+    },
+    {
+      "id": "icon_wizard_hat",
+      "name": "法师帽",
+      "category": "icons",
+      "tags": [
+        "wizard_hat",
+        "icon"
+      ],
+      "file": "assets/icons/icon_wizard_hat.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "paid",
+      "description": "像素图标：法师帽"
+    },
+    {
+      "id": "icon_scroll",
+      "name": "卷轴",
+      "category": "icons",
+      "tags": [
+        "scroll",
+        "icon"
+      ],
+      "file": "assets/icons/icon_scroll.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "paid",
+      "description": "像素图标：卷轴"
+    },
+    {
+      "id": "icon_spellbook",
+      "name": "魔法书",
+      "category": "icons",
+      "tags": [
+        "spellbook",
+        "icon"
+      ],
+      "file": "assets/icons/icon_spellbook.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "paid",
+      "description": "像素图标：魔法书"
+    },
+    {
+      "id": "icon_crystal_ball",
+      "name": "水晶球",
+      "category": "icons",
+      "tags": [
+        "crystal_ball",
+        "icon"
+      ],
+      "file": "assets/icons/icon_crystal_ball.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "paid",
+      "description": "像素图标：水晶球"
+    },
+    {
+      "id": "icon_talisman",
+      "name": "符咒",
+      "category": "icons",
+      "tags": [
+        "talisman",
+        "icon"
+      ],
+      "file": "assets/icons/icon_talisman.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "paid",
+      "description": "像素图标：符咒"
+    },
+    {
+      "id": "icon_elixir",
+      "name": "魔药",
+      "category": "icons",
+      "tags": [
+        "elixir",
+        "icon"
+      ],
+      "file": "assets/icons/icon_elixir.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "paid",
+      "description": "像素图标：魔药"
+    },
+    {
+      "id": "icon_fire_orb",
+      "name": "火球",
+      "category": "icons",
+      "tags": [
+        "fire_orb",
+        "icon"
+      ],
+      "file": "assets/icons/icon_fire_orb.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "paid",
+      "description": "像素图标：火球"
+    },
+    {
+      "id": "icon_ice_orb",
+      "name": "冰球",
+      "category": "icons",
+      "tags": [
+        "ice_orb",
+        "icon"
+      ],
+      "file": "assets/icons/icon_ice_orb.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "paid",
+      "description": "像素图标：冰球"
+    },
+    {
+      "id": "icon_thunder_orb",
+      "name": "雷球",
+      "category": "icons",
+      "tags": [
+        "thunder_orb",
+        "icon"
+      ],
+      "file": "assets/icons/icon_thunder_orb.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "paid",
+      "description": "像素图标：雷球"
+    },
+    {
+      "id": "icon_gold_coin",
+      "name": "金币",
+      "category": "icons",
+      "tags": [
+        "gold_coin",
+        "icon"
+      ],
+      "file": "assets/icons/icon_gold_coin.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "paid",
+      "description": "像素图标：金币"
+    },
+    {
+      "id": "icon_silver_coin",
+      "name": "银币",
+      "category": "icons",
+      "tags": [
+        "silver_coin",
+        "icon"
+      ],
+      "file": "assets/icons/icon_silver_coin.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "paid",
+      "description": "像素图标：银币"
+    },
+    {
+      "id": "icon_copper_coin",
+      "name": "铜币",
+      "category": "icons",
+      "tags": [
+        "copper_coin",
+        "icon"
+      ],
+      "file": "assets/icons/icon_copper_coin.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "paid",
+      "description": "像素图标：铜币"
+    },
+    {
+      "id": "icon_coin_purse",
+      "name": "钱袋",
+      "category": "icons",
+      "tags": [
+        "coin_purse",
+        "icon"
+      ],
+      "file": "assets/icons/icon_coin_purse.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "paid",
+      "description": "像素图标：钱袋"
+    },
+    {
+      "id": "icon_treasure_chest",
+      "name": "宝箱",
+      "category": "icons",
+      "tags": [
+        "treasure_chest",
+        "icon"
+      ],
+      "file": "assets/icons/icon_treasure_chest.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "paid",
+      "description": "像素图标：宝箱"
+    },
+    {
+      "id": "icon_gold_bar",
+      "name": "金条",
+      "category": "icons",
+      "tags": [
+        "gold_bar",
+        "icon"
+      ],
+      "file": "assets/icons/icon_gold_bar.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "paid",
+      "description": "像素图标：金条"
+    },
+    {
+      "id": "icon_key_2",
+      "name": "钥匙",
+      "category": "icons",
+      "tags": [
+        "key",
+        "icon"
+      ],
+      "file": "assets/icons/icon_key.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "paid",
+      "description": "像素图标：钥匙"
+    },
+    {
+      "id": "icon_torch",
+      "name": "火把",
+      "category": "icons",
+      "tags": [
+        "torch",
+        "icon"
+      ],
+      "file": "assets/icons/icon_torch.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "paid",
+      "description": "像素图标：火把"
+    },
+    {
+      "id": "decor_well",
+      "name": "水井",
+      "category": "decor",
+      "tags": [
+        "水井",
+        "decor"
+      ],
+      "file": "assets/decor/well.png",
+      "size": "1024x1024",
+      "format": "png",
+      "tier": "free",
+      "description": "免费包素材：水井"
+    },
+    {
+      "id": "decor_scarecrow",
+      "name": "稻草人",
+      "category": "decor",
+      "tags": [
+        "稻草人",
+        "decor"
+      ],
+      "file": "assets/decor/scarecrow.png",
+      "size": "1024x1024",
+      "format": "png",
+      "tier": "free",
+      "description": "免费包素材：稻草人"
+    },
+    {
+      "id": "decor_signpost",
+      "name": "路标",
+      "category": "decor",
+      "tags": [
+        "路标",
+        "decor"
+      ],
+      "file": "assets/decor/signpost.png",
+      "size": "1024x1024",
+      "format": "png",
+      "tier": "free",
+      "description": "免费包素材：路标"
+    },
+    {
+      "id": "decor_flower_bed",
+      "name": "花坛",
+      "category": "decor",
+      "tags": [
+        "花坛",
+        "decor"
+      ],
+      "file": "assets/decor/flower_bed.png",
+      "size": "1024x1024",
+      "format": "png",
+      "tier": "free",
+      "description": "免费包素材：花坛"
+    },
+    {
+      "id": "decor_campfire",
+      "name": "篝火",
+      "category": "decor",
+      "tags": [
+        "篝火",
+        "decor"
+      ],
+      "file": "assets/decor/campfire.png",
+      "size": "1024x1024",
+      "format": "png",
+      "tier": "free",
+      "description": "免费包素材：篝火"
+    },
+    {
+      "id": "decor_bridge",
+      "name": "木桥",
+      "category": "decor",
+      "tags": [
+        "木桥",
+        "decor"
+      ],
+      "file": "assets/decor/bridge.png",
+      "size": "1024x1024",
+      "format": "png",
+      "tier": "free",
+      "description": "免费包素材：木桥"
+    },
+    {
+      "id": "decor_bench",
+      "name": "石凳",
+      "category": "decor",
+      "tags": [
+        "石凳",
+        "decor"
+      ],
+      "file": "assets/decor/bench.png",
+      "size": "1024x1024",
+      "format": "png",
+      "tier": "free",
+      "description": "免费包素材：石凳"
+    },
+    {
+      "id": "tileset_snow",
+      "name": "雪地",
+      "category": "tileset",
+      "tags": [
+        "雪地",
+        "tileset"
+      ],
+      "file": "assets/tileset/snow.png",
+      "size": "1024x1024",
+      "format": "png",
+      "tier": "free",
+      "description": "免费包素材：雪地"
+    },
+    {
+      "id": "tileset_sand",
+      "name": "沙地",
+      "category": "tileset",
+      "tags": [
+        "沙地",
+        "tileset"
+      ],
+      "file": "assets/tileset/sand.png",
+      "size": "1024x1024",
+      "format": "png",
+      "tier": "free",
+      "description": "免费包素材：沙地"
+    },
+    {
+      "id": "tileset_cobblestone",
+      "name": "鹅卵石路",
+      "category": "tileset",
+      "tags": [
+        "鹅卵石路",
+        "tileset"
+      ],
+      "file": "assets/tileset/cobblestone.png",
+      "size": "1024x1024",
+      "format": "png",
+      "tier": "free",
+      "description": "免费包素材：鹅卵石路"
+    },
+    {
+      "id": "character_fisherman",
+      "name": "渔夫",
+      "category": "character",
+      "tags": [
+        "渔夫",
+        "character"
+      ],
+      "file": "assets/character/fisherman_spritesheet.png",
+      "size": "1024x1024",
+      "format": "png",
+      "tier": "free",
+      "description": "免费包素材：渔夫"
+    },
+    {
+      "id": "character_baker",
+      "name": "面包师",
+      "category": "character",
+      "tags": [
+        "面包师",
+        "character"
+      ],
+      "file": "assets/character/baker_spritesheet.png",
+      "size": "1024x1024",
+      "format": "png",
+      "tier": "free",
+      "description": "免费包素材：面包师"
+    },
+    {
+      "id": "building_barn",
+      "name": "谷仓",
+      "category": "building",
+      "tags": [
+        "谷仓",
+        "building"
+      ],
+      "file": "assets/building/barn.png",
+      "size": "1024x1024",
+      "format": "png",
+      "tier": "free",
+      "description": "免费包素材：谷仓"
+    },
+    {
+      "id": "monster_spider",
+      "name": "蜘蛛",
+      "category": "monsters",
+      "tags": [
+        "蜘蛛",
+        "monsters"
+      ],
+      "file": "assets/monsters/spider.png",
+      "size": "1024x1024",
+      "format": "png",
+      "tier": "paid",
+      "description": "付费包素材：蜘蛛"
+    },
+    {
+      "id": "monster_frog",
+      "name": "青蛙",
+      "category": "monsters",
+      "tags": [
+        "青蛙",
+        "monsters"
+      ],
+      "file": "assets/monsters/frog.png",
+      "size": "1024x1024",
+      "format": "png",
+      "tier": "paid",
+      "description": "付费包素材：青蛙"
+    },
+    {
+      "id": "monster_bee",
+      "name": "蜜蜂",
+      "category": "monsters",
+      "tags": [
+        "蜜蜂",
+        "monsters"
+      ],
+      "file": "assets/monsters/bee.png",
+      "size": "1024x1024",
+      "format": "png",
+      "tier": "paid",
+      "description": "付费包素材：蜜蜂"
+    },
+    {
+      "id": "monster_snail",
+      "name": "蜗牛",
+      "category": "monsters",
+      "tags": [
+        "蜗牛",
+        "monsters"
+      ],
+      "file": "assets/monsters/snail.png",
+      "size": "1024x1024",
+      "format": "png",
+      "tier": "paid",
+      "description": "付费包素材：蜗牛"
+    },
+    {
+      "id": "monster_snake",
+      "name": "蛇",
+      "category": "monsters",
+      "tags": [
+        "蛇",
+        "monsters"
+      ],
+      "file": "assets/monsters/snake.png",
+      "size": "1024x1024",
+      "format": "png",
+      "tier": "paid",
+      "description": "付费包素材：蛇"
+    },
+    {
+      "id": "monster_crow",
+      "name": "乌鸦",
+      "category": "monsters",
+      "tags": [
+        "乌鸦",
+        "monsters"
+      ],
+      "file": "assets/monsters/crow.png",
+      "size": "1024x1024",
+      "format": "png",
+      "tier": "paid",
+      "description": "付费包素材：乌鸦"
+    },
+    {
+      "id": "monster_rabbit",
+      "name": "兔子",
+      "category": "monsters",
+      "tags": [
+        "兔子",
+        "monsters"
+      ],
+      "file": "assets/monsters/rabbit.png",
+      "size": "1024x1024",
+      "format": "png",
+      "tier": "paid",
+      "description": "付费包素材：兔子"
+    },
+    {
+      "id": "monster_hedgehog",
+      "name": "刺猬",
+      "category": "monsters",
+      "tags": [
+        "刺猬",
+        "monsters"
+      ],
+      "file": "assets/monsters/hedgehog.png",
+      "size": "1024x1024",
+      "format": "png",
+      "tier": "paid",
+      "description": "付费包素材：刺猬"
+    },
+    {
+      "id": "npc_doctor",
+      "name": "医生",
+      "category": "npc",
+      "tags": [
+        "医生",
+        "npc"
+      ],
+      "file": "assets/npc/doctor.png",
+      "size": "1024x1024",
+      "format": "png",
+      "tier": "paid",
+      "description": "付费包素材：医生"
+    },
+    {
+      "id": "npc_innkeeper",
+      "name": "酒馆老板",
+      "category": "npc",
+      "tags": [
+        "酒馆老板",
+        "npc"
+      ],
+      "file": "assets/npc/innkeeper.png",
+      "size": "1024x1024",
+      "format": "png",
+      "tier": "paid",
+      "description": "付费包素材：酒馆老板"
+    },
+    {
+      "id": "npc_hunter",
+      "name": "猎人",
+      "category": "npc",
+      "tags": [
+        "猎人",
+        "npc"
+      ],
+      "file": "assets/npc/hunter.png",
+      "size": "1024x1024",
+      "format": "png",
+      "tier": "paid",
+      "description": "付费包素材：猎人"
+    },
+    {
+      "id": "npc_tailor",
+      "name": "裁缝",
+      "category": "npc",
+      "tags": [
+        "裁缝",
+        "npc"
+      ],
+      "file": "assets/npc/tailor.png",
+      "size": "1024x1024",
+      "format": "png",
+      "tier": "paid",
+      "description": "付费包素材：裁缝"
+    },
+    {
+      "id": "tileset_volcanic",
+      "name": "火山地",
+      "category": "tileset",
+      "tags": [
+        "火山地",
+        "tileset"
+      ],
+      "file": "assets/tileset/volcanic.png",
+      "size": "1024x1024",
+      "format": "png",
+      "tier": "paid",
+      "description": "付费包素材：火山地"
+    },
+    {
+      "id": "tileset_ice",
+      "name": "冰面",
+      "category": "tileset",
+      "tags": [
+        "冰面",
+        "tileset"
+      ],
+      "file": "assets/tileset/ice.png",
+      "size": "1024x1024",
+      "format": "png",
+      "tier": "paid",
+      "description": "付费包素材：冰面"
+    },
+    {
+      "id": "tileset_rocky",
+      "name": "岩石地",
+      "category": "tileset",
+      "tags": [
+        "岩石地",
+        "tileset"
+      ],
+      "file": "assets/tileset/rocky.png",
+      "size": "1024x1024",
+      "format": "png",
+      "tier": "paid",
+      "description": "付费包素材：岩石地"
+    },
+    {
+      "id": "tileset_swamp",
+      "name": "沼泽",
+      "category": "tileset",
+      "tags": [
+        "沼泽",
+        "tileset"
+      ],
+      "file": "assets/tileset/swamp.png",
+      "size": "1024x1024",
+      "format": "png",
+      "tier": "paid",
+      "description": "付费包素材：沼泽"
+    },
+    {
+      "id": "tileset_brick_wall",
+      "name": "砖墙",
+      "category": "tileset",
+      "tags": [
+        "砖墙",
+        "tileset"
+      ],
+      "file": "assets/tileset/brick_wall.png",
+      "size": "1024x1024",
+      "format": "png",
+      "tier": "paid",
+      "description": "付费包素材：砖墙"
+    },
+    {
+      "id": "tileset_wooden_planks",
+      "name": "木板路",
+      "category": "tileset",
+      "tags": [
+        "木板路",
+        "tileset"
+      ],
+      "file": "assets/tileset/wooden_planks.png",
+      "size": "1024x1024",
+      "format": "png",
+      "tier": "paid",
+      "description": "付费包素材：木板路"
+    },
+    {
+      "id": "decor_anvil",
+      "name": "铁砧",
+      "category": "decor",
+      "tags": [
+        "铁砧",
+        "decor"
+      ],
+      "file": "assets/decor/anvil.png",
+      "size": "1024x1024",
+      "format": "png",
+      "tier": "paid",
+      "description": "付费包素材：铁砧"
+    },
+    {
+      "id": "decor_pot",
+      "name": "陶罐",
+      "category": "decor",
+      "tags": [
+        "陶罐",
+        "decor"
+      ],
+      "file": "assets/decor/pot.png",
+      "size": "1024x1024",
+      "format": "png",
+      "tier": "paid",
+      "description": "付费包素材：陶罐"
+    },
+    {
+      "id": "decor_basket",
+      "name": "篮子",
+      "category": "decor",
+      "tags": [
+        "篮子",
+        "decor"
+      ],
+      "file": "assets/decor/basket.png",
+      "size": "1024x1024",
+      "format": "png",
+      "tier": "paid",
+      "description": "付费包素材：篮子"
+    },
+    {
+      "id": "decor_bookshelf",
+      "name": "书架",
+      "category": "decor",
+      "tags": [
+        "书架",
+        "decor"
+      ],
+      "file": "assets/decor/bookshelf.png",
+      "size": "1024x1024",
+      "format": "png",
+      "tier": "paid",
+      "description": "付费包素材：书架"
+    },
+    {
+      "id": "decor_flag",
+      "name": "旗帜",
+      "category": "decor",
+      "tags": [
+        "旗帜",
+        "decor"
+      ],
+      "file": "assets/decor/flag.png",
+      "size": "1024x1024",
+      "format": "png",
+      "tier": "paid",
+      "description": "付费包素材：旗帜"
+    },
+    {
+      "id": "decor_candlestick",
+      "name": "蜡烛台",
+      "category": "decor",
+      "tags": [
+        "蜡烛台",
+        "decor"
+      ],
+      "file": "assets/decor/candlestick.png",
+      "size": "1024x1024",
+      "format": "png",
+      "tier": "paid",
+      "description": "付费包素材：蜡烛台"
     }
   ]
 }
