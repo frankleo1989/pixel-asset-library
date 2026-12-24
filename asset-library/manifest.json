@@ -300,6 +300,72 @@
       "format": "png",
       "tier": "paid",
       "description": "室内奶油色陶瓷地砖无缝纹理"
+    },
+    {
+      "id": "character_farmgirl",
+      "name": "农场女孩",
+      "category": "character",
+      "tags": ["farmgirl", "character", "sprite", "walking"],
+      "file": "assets/character/farmgirl_spritesheet.png",
+      "size": "1024x1024",
+      "format": "png",
+      "tier": "free",
+      "description": "戴遮阳帽的农场女孩，四方向行走16帧，免费包第二主角"
+    },
+    {
+      "id": "decor_fence",
+      "name": "栅栏",
+      "category": "decor",
+      "tags": ["fence", "decor", "wooden"],
+      "file": "assets/decor/fence.png",
+      "size": "1024x1024",
+      "format": "png",
+      "tier": "free",
+      "description": "木栅栏装饰"
+    },
+    {
+      "id": "decor_rocks",
+      "name": "石头",
+      "category": "decor",
+      "tags": ["rock", "decor", "stone"],
+      "file": "assets/decor/rocks.png",
+      "size": "1024x1024",
+      "format": "png",
+      "tier": "free",
+      "description": "灰色小石堆装饰"
+    },
+    {
+      "id": "decor_crate",
+      "name": "木箱",
+      "category": "decor",
+      "tags": ["crate", "decor", "wooden"],
+      "file": "assets/decor/crate.png",
+      "size": "1024x1024",
+      "format": "png",
+      "tier": "free",
+      "description": "木箱装饰"
+    },
+    {
+      "id": "decor_barrel",
+      "name": "木桶",
+      "category": "decor",
+      "tags": ["barrel", "decor", "wooden"],
+      "file": "assets/decor/barrel.png",
+      "size": "1024x1024",
+      "format": "png",
+      "tier": "free",
+      "description": "木桶装饰"
+    },
+    {
+      "id": "tileset_stone_path",
+      "name": "石路地面",
+      "category": "tileset",
+      "tags": ["stone", "path", "tile", "ground", "seamless"],
+      "file": "assets/tileset/stone_path.png",
+      "size": "1024x1024",
+      "format": "png",
+      "tier": "free",
+      "description": "石路地面无缝纹理"
     }
   ]
 }
