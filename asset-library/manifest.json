@@ -2175,6 +2175,118 @@
       "format": "png",
       "tier": "paid",
       "description": "付费包素材：蜡烛台"
+    },
+    {
+      "id": "building_blacksmith",
+      "name": "铁匠铺",
+      "category": "building",
+      "tags": [
+        "铁匠铺",
+        "building"
+      ],
+      "file": "assets/building/blacksmith.png",
+      "size": "1024x1024",
+      "format": "png",
+      "tier": "paid",
+      "description": "付费包素材：铁匠铺"
+    },
+    {
+      "id": "building_tavern",
+      "name": "酒馆",
+      "category": "building",
+      "tags": [
+        "酒馆",
+        "building"
+      ],
+      "file": "assets/building/tavern.png",
+      "size": "1024x1024",
+      "format": "png",
+      "tier": "paid",
+      "description": "付费包素材：酒馆"
+    },
+    {
+      "id": "building_general_store",
+      "name": "杂货店",
+      "category": "building",
+      "tags": [
+        "杂货店",
+        "building"
+      ],
+      "file": "assets/building/general_store.png",
+      "size": "1024x1024",
+      "format": "png",
+      "tier": "paid",
+      "description": "付费包素材：杂货店"
+    },
+    {
+      "id": "building_chapel",
+      "name": "教堂",
+      "category": "building",
+      "tags": [
+        "教堂",
+        "building"
+      ],
+      "file": "assets/building/chapel.png",
+      "size": "1024x1024",
+      "format": "png",
+      "tier": "paid",
+      "description": "付费包素材：教堂"
+    },
+    {
+      "id": "decor_table",
+      "name": "木桌",
+      "category": "decor",
+      "tags": [
+        "木桌",
+        "decor"
+      ],
+      "file": "assets/decor/table.png",
+      "size": "1024x1024",
+      "format": "png",
+      "tier": "paid",
+      "description": "付费包素材：木桌"
+    },
+    {
+      "id": "decor_chair",
+      "name": "木椅",
+      "category": "decor",
+      "tags": [
+        "木椅",
+        "decor"
+      ],
+      "file": "assets/decor/chair.png",
+      "size": "1024x1024",
+      "format": "png",
+      "tier": "paid",
+      "description": "付费包素材：木椅"
+    },
+    {
+      "id": "npc_child",
+      "name": "小孩",
+      "category": "npc",
+      "tags": [
+        "小孩",
+        "npc"
+      ],
+      "file": "assets/npc/child.png",
+      "size": "1024x1024",
+      "format": "png",
+      "tier": "paid",
+      "description": "付费包素材：小孩"
+    },
+    {
+      "id": "npc_grandma",
+      "name": "老奶奶",
+      "category": "npc",
+      "tags": [
+        "老奶奶",
+        "npc"
+      ],
+      "file": "assets/npc/grandma.png",
+      "size": "1024x1024",
+      "format": "png",
+      "tier": "paid",
+      "description": "付费包素材：老奶奶"
     }
   ]
 }
