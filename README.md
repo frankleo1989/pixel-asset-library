@@ -35,6 +35,20 @@ A **16-bit cozy fantasy** pixel art pack — warm, natural and kid-friendly, unl
 
 ---
 
+## ❄️ 第二套 · 冰雪主题包（104 素材 · 付费）
+
+| 分类 | 数量 | 内容 |
+|---|---|---|
+| icons | 64 | 冰雪食物 / 材料 / 武器防具 / 魔法货币图标 |
+| monsters | 16 | 冰史莱姆 / 雪人怪 / 企鹅战士 / 雪狼 / 白熊 等 + Boss 冰霜巨人 / 雪之女王 |
+| npc | 10 | 冰法师 / 雪人村民 / 企鹅商人 / 冰之女王 等 |
+| tileset | 10 | 雪地 / 冰面 / 冻土 / 冰砖 / 冰川 / 冰湖 等 |
+| building / decor | 4 | 冰屋 / 雪城堡 / 冰晶簇 / 雪松 |
+
+与田园奇幻包同规格（16×16 网格、32 色、PNG），冰雪蓝白配色。
+
+---
+
 ## 🚀 在线体验
 
 - **落地页（免费 Starter Kit 下载）**：https://pixel-asset-library.app.workbuddy.host/?sharecode=D475VW5M5K

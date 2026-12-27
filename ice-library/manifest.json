@@ -1,0 +1,1568 @@
+{
+  "name": "治愈系冰雪奇幻像素素材包",
+  "version": "0.1.0",
+  "license": "商用授权 · 禁止转售素材本身",
+  "license_terms": "可免费用于个人与商业游戏项目；禁止将素材本身单独转售、再分发或上传至其他素材平台；无需署名（欢迎署名）。",
+  "assets": [
+    {
+      "id": "ice_icon_snow_berry",
+      "name": "雪莓",
+      "category": "icons",
+      "tags": [
+        "snow_berry",
+        "icon",
+        "winter"
+      ],
+      "file": "assets/icons/ice_snow_berry.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "paid",
+      "description": "冰雪图标：雪莓"
+    },
+    {
+      "id": "ice_icon_frost_apple",
+      "name": "霜苹果",
+      "category": "icons",
+      "tags": [
+        "frost_apple",
+        "icon",
+        "winter"
+      ],
+      "file": "assets/icons/ice_frost_apple.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "paid",
+      "description": "冰雪图标：霜苹果"
+    },
+    {
+      "id": "ice_icon_ice_candy",
+      "name": "冰晶糖",
+      "category": "icons",
+      "tags": [
+        "ice_candy",
+        "icon",
+        "winter"
+      ],
+      "file": "assets/icons/ice_ice_candy.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "paid",
+      "description": "冰雪图标：冰晶糖"
+    },
+    {
+      "id": "ice_icon_snowflake_cookie",
+      "name": "雪花饼干",
+      "category": "icons",
+      "tags": [
+        "snowflake_cookie",
+        "icon",
+        "winter"
+      ],
+      "file": "assets/icons/ice_snowflake_cookie.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "paid",
+      "description": "冰雪图标：雪花饼干"
+    },
+    {
+      "id": "ice_icon_ice_cheese",
+      "name": "冰奶酪",
+      "category": "icons",
+      "tags": [
+        "ice_cheese",
+        "icon",
+        "winter"
+      ],
+      "file": "assets/icons/ice_ice_cheese.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "paid",
+      "description": "冰雪图标：冰奶酪"
+    },
+    {
+      "id": "ice_icon_snow_fish",
+      "name": "雪鱼",
+      "category": "icons",
+      "tags": [
+        "snow_fish",
+        "icon",
+        "winter"
+      ],
+      "file": "assets/icons/ice_snow_fish.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "paid",
+      "description": "冰雪图标：雪鱼"
+    },
+    {
+      "id": "ice_icon_ice_egg",
+      "name": "冰蛋",
+      "category": "icons",
+      "tags": [
+        "ice_egg",
+        "icon",
+        "winter"
+      ],
+      "file": "assets/icons/ice_ice_egg.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "paid",
+      "description": "冰雪图标：冰蛋"
+    },
+    {
+      "id": "ice_icon_snow_mushroom",
+      "name": "雪蘑菇",
+      "category": "icons",
+      "tags": [
+        "snow_mushroom",
+        "icon",
+        "winter"
+      ],
+      "file": "assets/icons/ice_snow_mushroom.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "paid",
+      "description": "冰雪图标：雪蘑菇"
+    },
+    {
+      "id": "ice_icon_ice_carrot",
+      "name": "冰胡萝卜",
+      "category": "icons",
+      "tags": [
+        "ice_carrot",
+        "icon",
+        "winter"
+      ],
+      "file": "assets/icons/ice_ice_carrot.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "paid",
+      "description": "冰雪图标：冰胡萝卜"
+    },
+    {
+      "id": "ice_icon_snow_pumpkin",
+      "name": "雪南瓜",
+      "category": "icons",
+      "tags": [
+        "snow_pumpkin",
+        "icon",
+        "winter"
+      ],
+      "file": "assets/icons/ice_snow_pumpkin.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "paid",
+      "description": "冰雪图标：雪南瓜"
+    },
+    {
+      "id": "ice_icon_ice_honey",
+      "name": "冰蜂蜜",
+      "category": "icons",
+      "tags": [
+        "ice_honey",
+        "icon",
+        "winter"
+      ],
+      "file": "assets/icons/ice_ice_honey.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "paid",
+      "description": "冰雪图标：冰蜂蜜"
+    },
+    {
+      "id": "ice_icon_snow_cake",
+      "name": "雪蛋糕",
+      "category": "icons",
+      "tags": [
+        "snow_cake",
+        "icon",
+        "winter"
+      ],
+      "file": "assets/icons/ice_snow_cake.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "paid",
+      "description": "冰雪图标：雪蛋糕"
+    },
+    {
+      "id": "ice_icon_ice_pop",
+      "name": "冰棍",
+      "category": "icons",
+      "tags": [
+        "ice_pop",
+        "icon",
+        "winter"
+      ],
+      "file": "assets/icons/ice_ice_pop.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "paid",
+      "description": "冰雪图标：冰棍"
+    },
+    {
+      "id": "ice_icon_hot_cocoa",
+      "name": "热可可",
+      "category": "icons",
+      "tags": [
+        "hot_cocoa",
+        "icon",
+        "winter"
+      ],
+      "file": "assets/icons/ice_hot_cocoa.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "paid",
+      "description": "冰雪图标：热可可"
+    },
+    {
+      "id": "ice_icon_snow_bread",
+      "name": "雪面包",
+      "category": "icons",
+      "tags": [
+        "snow_bread",
+        "icon",
+        "winter"
+      ],
+      "file": "assets/icons/ice_snow_bread.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "paid",
+      "description": "冰雪图标：雪面包"
+    },
+    {
+      "id": "ice_icon_ice_grape",
+      "name": "冰葡萄",
+      "category": "icons",
+      "tags": [
+        "ice_grape",
+        "icon",
+        "winter"
+      ],
+      "file": "assets/icons/ice_ice_grape.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "paid",
+      "description": "冰雪图标：冰葡萄"
+    },
+    {
+      "id": "ice_icon_ice_block",
+      "name": "冰块",
+      "category": "icons",
+      "tags": [
+        "ice_block",
+        "icon",
+        "winter"
+      ],
+      "file": "assets/icons/ice_ice_block.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "paid",
+      "description": "冰雪图标：冰块"
+    },
+    {
+      "id": "ice_icon_snowball",
+      "name": "雪球",
+      "category": "icons",
+      "tags": [
+        "snowball",
+        "icon",
+        "winter"
+      ],
+      "file": "assets/icons/ice_snowball.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "paid",
+      "description": "冰雪图标：雪球"
+    },
+    {
+      "id": "ice_icon_ice_crystal",
+      "name": "冰晶",
+      "category": "icons",
+      "tags": [
+        "ice_crystal",
+        "icon",
+        "winter"
+      ],
+      "file": "assets/icons/ice_ice_crystal.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "paid",
+      "description": "冰雪图标：冰晶"
+    },
+    {
+      "id": "ice_icon_sapphire",
+      "name": "蓝宝石",
+      "category": "icons",
+      "tags": [
+        "sapphire",
+        "icon",
+        "winter"
+      ],
+      "file": "assets/icons/ice_sapphire.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "paid",
+      "description": "冰雪图标：蓝宝石"
+    },
+    {
+      "id": "ice_icon_white_crystal",
+      "name": "白水晶",
+      "category": "icons",
+      "tags": [
+        "white_crystal",
+        "icon",
+        "winter"
+      ],
+      "file": "assets/icons/ice_white_crystal.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "paid",
+      "description": "冰雪图标：白水晶"
+    },
+    {
+      "id": "ice_icon_frozen_wood",
+      "name": "冻木",
+      "category": "icons",
+      "tags": [
+        "frozen_wood",
+        "icon",
+        "winter"
+      ],
+      "file": "assets/icons/ice_frozen_wood.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "paid",
+      "description": "冰雪图标：冻木"
+    },
+    {
+      "id": "ice_icon_silver_ore",
+      "name": "银矿石",
+      "category": "icons",
+      "tags": [
+        "silver_ore",
+        "icon",
+        "winter"
+      ],
+      "file": "assets/icons/ice_silver_ore.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "paid",
+      "description": "冰雪图标：银矿石"
+    },
+    {
+      "id": "ice_icon_white_coal",
+      "name": "白煤",
+      "category": "icons",
+      "tags": [
+        "white_coal",
+        "icon",
+        "winter"
+      ],
+      "file": "assets/icons/ice_white_coal.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "paid",
+      "description": "冰雪图标：白煤"
+    },
+    {
+      "id": "ice_icon_ice_feather",
+      "name": "冰羽毛",
+      "category": "icons",
+      "tags": [
+        "ice_feather",
+        "icon",
+        "winter"
+      ],
+      "file": "assets/icons/ice_ice_feather.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "paid",
+      "description": "冰雪图标：冰羽毛"
+    },
+    {
+      "id": "ice_icon_snow_fur",
+      "name": "雪皮毛",
+      "category": "icons",
+      "tags": [
+        "snow_fur",
+        "icon",
+        "winter"
+      ],
+      "file": "assets/icons/ice_snow_fur.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "paid",
+      "description": "冰雪图标：雪皮毛"
+    },
+    {
+      "id": "ice_icon_ice_silk",
+      "name": "冰丝",
+      "category": "icons",
+      "tags": [
+        "ice_silk",
+        "icon",
+        "winter"
+      ],
+      "file": "assets/icons/ice_ice_silk.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "paid",
+      "description": "冰雪图标：冰丝"
+    },
+    {
+      "id": "ice_icon_snowflake",
+      "name": "雪花",
+      "category": "icons",
+      "tags": [
+        "snowflake",
+        "icon",
+        "winter"
+      ],
+      "file": "assets/icons/ice_snowflake.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "paid",
+      "description": "冰雪图标：雪花"
+    },
+    {
+      "id": "ice_icon_ice_flower",
+      "name": "冰花",
+      "category": "icons",
+      "tags": [
+        "ice_flower",
+        "icon",
+        "winter"
+      ],
+      "file": "assets/icons/ice_ice_flower.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "paid",
+      "description": "冰雪图标：冰花"
+    },
+    {
+      "id": "ice_icon_frozen_bone",
+      "name": "冻骨",
+      "category": "icons",
+      "tags": [
+        "frozen_bone",
+        "icon",
+        "winter"
+      ],
+      "file": "assets/icons/ice_frozen_bone.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "paid",
+      "description": "冰雪图标：冻骨"
+    },
+    {
+      "id": "ice_icon_ice_scale",
+      "name": "冰鳞",
+      "category": "icons",
+      "tags": [
+        "ice_scale",
+        "icon",
+        "winter"
+      ],
+      "file": "assets/icons/ice_ice_scale.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "paid",
+      "description": "冰雪图标：冰鳞"
+    },
+    {
+      "id": "ice_icon_snow_stone",
+      "name": "雪石",
+      "category": "icons",
+      "tags": [
+        "snow_stone",
+        "icon",
+        "winter"
+      ],
+      "file": "assets/icons/ice_snow_stone.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "paid",
+      "description": "冰雪图标：雪石"
+    },
+    {
+      "id": "ice_icon_ice_sword",
+      "name": "冰剑",
+      "category": "icons",
+      "tags": [
+        "ice_sword",
+        "icon",
+        "winter"
+      ],
+      "file": "assets/icons/ice_ice_sword.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "paid",
+      "description": "冰雪图标：冰剑"
+    },
+    {
+      "id": "ice_icon_snow_blade",
+      "name": "雪刃",
+      "category": "icons",
+      "tags": [
+        "snow_blade",
+        "icon",
+        "winter"
+      ],
+      "file": "assets/icons/ice_snow_blade.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "paid",
+      "description": "冰雪图标：雪刃"
+    },
+    {
+      "id": "ice_icon_ice_axe",
+      "name": "冰斧",
+      "category": "icons",
+      "tags": [
+        "ice_axe",
+        "icon",
+        "winter"
+      ],
+      "file": "assets/icons/ice_ice_axe.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "paid",
+      "description": "冰雪图标：冰斧"
+    },
+    {
+      "id": "ice_icon_ice_spear",
+      "name": "冰矛",
+      "category": "icons",
+      "tags": [
+        "ice_spear",
+        "icon",
+        "winter"
+      ],
+      "file": "assets/icons/ice_ice_spear.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "paid",
+      "description": "冰雪图标：冰矛"
+    },
+    {
+      "id": "ice_icon_ice_bow",
+      "name": "冰弓",
+      "category": "icons",
+      "tags": [
+        "ice_bow",
+        "icon",
+        "winter"
+      ],
+      "file": "assets/icons/ice_ice_bow.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "paid",
+      "description": "冰雪图标：冰弓"
+    },
+    {
+      "id": "ice_icon_ice_arrow",
+      "name": "冰箭",
+      "category": "icons",
+      "tags": [
+        "ice_arrow",
+        "icon",
+        "winter"
+      ],
+      "file": "assets/icons/ice_ice_arrow.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "paid",
+      "description": "冰雪图标：冰箭"
+    },
+    {
+      "id": "ice_icon_ice_hammer",
+      "name": "冰锤",
+      "category": "icons",
+      "tags": [
+        "ice_hammer",
+        "icon",
+        "winter"
+      ],
+      "file": "assets/icons/ice_ice_hammer.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "paid",
+      "description": "冰雪图标：冰锤"
+    },
+    {
+      "id": "ice_icon_ice_staff",
+      "name": "冰法杖",
+      "category": "icons",
+      "tags": [
+        "ice_staff",
+        "icon",
+        "winter"
+      ],
+      "file": "assets/icons/ice_ice_staff.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "paid",
+      "description": "冰雪图标：冰法杖"
+    },
+    {
+      "id": "ice_icon_ice_shield",
+      "name": "冰盾",
+      "category": "icons",
+      "tags": [
+        "ice_shield",
+        "icon",
+        "winter"
+      ],
+      "file": "assets/icons/ice_ice_shield.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "paid",
+      "description": "冰雪图标：冰盾"
+    },
+    {
+      "id": "ice_icon_snow_shield",
+      "name": "雪盾",
+      "category": "icons",
+      "tags": [
+        "snow_shield",
+        "icon",
+        "winter"
+      ],
+      "file": "assets/icons/ice_snow_shield.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "paid",
+      "description": "冰雪图标：雪盾"
+    },
+    {
+      "id": "ice_icon_ice_helmet",
+      "name": "冰盔",
+      "category": "icons",
+      "tags": [
+        "ice_helmet",
+        "icon",
+        "winter"
+      ],
+      "file": "assets/icons/ice_ice_helmet.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "paid",
+      "description": "冰雪图标：冰盔"
+    },
+    {
+      "id": "ice_icon_ice_armor",
+      "name": "冰甲",
+      "category": "icons",
+      "tags": [
+        "ice_armor",
+        "icon",
+        "winter"
+      ],
+      "file": "assets/icons/ice_ice_armor.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "paid",
+      "description": "冰雪图标：冰甲"
+    },
+    {
+      "id": "ice_icon_snow_robe",
+      "name": "雪袍",
+      "category": "icons",
+      "tags": [
+        "snow_robe",
+        "icon",
+        "winter"
+      ],
+      "file": "assets/icons/ice_snow_robe.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "paid",
+      "description": "冰雪图标：雪袍"
+    },
+    {
+      "id": "ice_icon_ice_boots",
+      "name": "冰靴",
+      "category": "icons",
+      "tags": [
+        "ice_boots",
+        "icon",
+        "winter"
+      ],
+      "file": "assets/icons/ice_ice_boots.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "paid",
+      "description": "冰雪图标：冰靴"
+    },
+    {
+      "id": "ice_icon_ice_ring",
+      "name": "冰戒",
+      "category": "icons",
+      "tags": [
+        "ice_ring",
+        "icon",
+        "winter"
+      ],
+      "file": "assets/icons/ice_ice_ring.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "paid",
+      "description": "冰雪图标：冰戒"
+    },
+    {
+      "id": "ice_icon_snow_hat",
+      "name": "雪帽",
+      "category": "icons",
+      "tags": [
+        "snow_hat",
+        "icon",
+        "winter"
+      ],
+      "file": "assets/icons/ice_snow_hat.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "paid",
+      "description": "冰雪图标：雪帽"
+    },
+    {
+      "id": "ice_icon_ice_scroll",
+      "name": "冰卷轴",
+      "category": "icons",
+      "tags": [
+        "ice_scroll",
+        "icon",
+        "winter"
+      ],
+      "file": "assets/icons/ice_ice_scroll.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "paid",
+      "description": "冰雪图标：冰卷轴"
+    },
+    {
+      "id": "ice_icon_snow_spellbook",
+      "name": "雪魔法书",
+      "category": "icons",
+      "tags": [
+        "snow_spellbook",
+        "icon",
+        "winter"
+      ],
+      "file": "assets/icons/ice_snow_spellbook.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "paid",
+      "description": "冰雪图标：雪魔法书"
+    },
+    {
+      "id": "ice_icon_ice_crystal_ball",
+      "name": "冰晶球",
+      "category": "icons",
+      "tags": [
+        "ice_crystal_ball",
+        "icon",
+        "winter"
+      ],
+      "file": "assets/icons/ice_ice_crystal_ball.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "paid",
+      "description": "冰雪图标：冰晶球"
+    },
+    {
+      "id": "ice_icon_ice_talisman",
+      "name": "冰符咒",
+      "category": "icons",
+      "tags": [
+        "ice_talisman",
+        "icon",
+        "winter"
+      ],
+      "file": "assets/icons/ice_ice_talisman.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "paid",
+      "description": "冰雪图标：冰符咒"
+    },
+    {
+      "id": "ice_icon_ice_elixir",
+      "name": "冰魔药",
+      "category": "icons",
+      "tags": [
+        "ice_elixir",
+        "icon",
+        "winter"
+      ],
+      "file": "assets/icons/ice_ice_elixir.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "paid",
+      "description": "冰雪图标：冰魔药"
+    },
+    {
+      "id": "ice_icon_snow_orb",
+      "name": "雪球",
+      "category": "icons",
+      "tags": [
+        "snow_orb",
+        "icon",
+        "winter"
+      ],
+      "file": "assets/icons/ice_snow_orb.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "paid",
+      "description": "冰雪图标：雪球"
+    },
+    {
+      "id": "ice_icon_ice_orb",
+      "name": "冰球",
+      "category": "icons",
+      "tags": [
+        "ice_orb",
+        "icon",
+        "winter"
+      ],
+      "file": "assets/icons/ice_ice_orb.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "paid",
+      "description": "冰雪图标：冰球"
+    },
+    {
+      "id": "ice_icon_frost_orb",
+      "name": "霜球",
+      "category": "icons",
+      "tags": [
+        "frost_orb",
+        "icon",
+        "winter"
+      ],
+      "file": "assets/icons/ice_frost_orb.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "paid",
+      "description": "冰雪图标：霜球"
+    },
+    {
+      "id": "ice_icon_ice_gold_coin",
+      "name": "冰金币",
+      "category": "icons",
+      "tags": [
+        "ice_gold_coin",
+        "icon",
+        "winter"
+      ],
+      "file": "assets/icons/ice_ice_gold_coin.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "paid",
+      "description": "冰雪图标：冰金币"
+    },
+    {
+      "id": "ice_icon_ice_silver_coin",
+      "name": "冰银币",
+      "category": "icons",
+      "tags": [
+        "ice_silver_coin",
+        "icon",
+        "winter"
+      ],
+      "file": "assets/icons/ice_ice_silver_coin.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "paid",
+      "description": "冰雪图标：冰银币"
+    },
+    {
+      "id": "ice_icon_ice_copper_coin",
+      "name": "冰铜币",
+      "category": "icons",
+      "tags": [
+        "ice_copper_coin",
+        "icon",
+        "winter"
+      ],
+      "file": "assets/icons/ice_ice_copper_coin.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "paid",
+      "description": "冰雪图标：冰铜币"
+    },
+    {
+      "id": "ice_icon_ice_coin_purse",
+      "name": "冰钱袋",
+      "category": "icons",
+      "tags": [
+        "ice_coin_purse",
+        "icon",
+        "winter"
+      ],
+      "file": "assets/icons/ice_ice_coin_purse.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "paid",
+      "description": "冰雪图标：冰钱袋"
+    },
+    {
+      "id": "ice_icon_ice_treasure_chest",
+      "name": "冰宝箱",
+      "category": "icons",
+      "tags": [
+        "ice_treasure_chest",
+        "icon",
+        "winter"
+      ],
+      "file": "assets/icons/ice_ice_treasure_chest.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "paid",
+      "description": "冰雪图标：冰宝箱"
+    },
+    {
+      "id": "ice_icon_ice_gold_bar",
+      "name": "冰金条",
+      "category": "icons",
+      "tags": [
+        "ice_gold_bar",
+        "icon",
+        "winter"
+      ],
+      "file": "assets/icons/ice_ice_gold_bar.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "paid",
+      "description": "冰雪图标：冰金条"
+    },
+    {
+      "id": "ice_icon_ice_key",
+      "name": "冰钥匙",
+      "category": "icons",
+      "tags": [
+        "ice_key",
+        "icon",
+        "winter"
+      ],
+      "file": "assets/icons/ice_ice_key.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "paid",
+      "description": "冰雪图标：冰钥匙"
+    },
+    {
+      "id": "ice_icon_ice_torch",
+      "name": "冰火把",
+      "category": "icons",
+      "tags": [
+        "ice_torch",
+        "icon",
+        "winter"
+      ],
+      "file": "assets/icons/ice_ice_torch.png",
+      "size": "256x256",
+      "format": "png",
+      "tier": "paid",
+      "description": "冰雪图标：冰火把"
+    },
+    {
+      "id": "ice_npc_mage",
+      "name": "冰法师",
+      "category": "npc",
+      "tags": [
+        "冰法师",
+        "npc",
+        "winter"
+      ],
+      "file": "assets/npc/ice_mage.png",
+      "size": "1024x1024",
+      "format": "png",
+      "tier": "paid",
+      "description": "冰雪素材：冰法师"
+    },
+    {
+      "id": "ice_npc_snowman",
+      "name": "雪人村民",
+      "category": "npc",
+      "tags": [
+        "雪人村民",
+        "npc",
+        "winter"
+      ],
+      "file": "assets/npc/snowman.png",
+      "size": "1024x1024",
+      "format": "png",
+      "tier": "paid",
+      "description": "冰雪素材：雪人村民"
+    },
+    {
+      "id": "ice_npc_penguin",
+      "name": "企鹅商人",
+      "category": "npc",
+      "tags": [
+        "企鹅商人",
+        "npc",
+        "winter"
+      ],
+      "file": "assets/npc/penguin_merchant.png",
+      "size": "1024x1024",
+      "format": "png",
+      "tier": "paid",
+      "description": "冰雪素材：企鹅商人"
+    },
+    {
+      "id": "ice_npc_bear_hunter",
+      "name": "北极熊猎人",
+      "category": "npc",
+      "tags": [
+        "北极熊猎人",
+        "npc",
+        "winter"
+      ],
+      "file": "assets/npc/polar_bear_hunter.png",
+      "size": "1024x1024",
+      "format": "png",
+      "tier": "paid",
+      "description": "冰雪素材：北极熊猎人"
+    },
+    {
+      "id": "ice_npc_reindeer",
+      "name": "驯鹿车夫",
+      "category": "npc",
+      "tags": [
+        "驯鹿车夫",
+        "npc",
+        "winter"
+      ],
+      "file": "assets/npc/reindeer_driver.png",
+      "size": "1024x1024",
+      "format": "png",
+      "tier": "paid",
+      "description": "冰雪素材：驯鹿车夫"
+    },
+    {
+      "id": "ice_npc_inuit",
+      "name": "因纽特村民",
+      "category": "npc",
+      "tags": [
+        "因纽特村民",
+        "npc",
+        "winter"
+      ],
+      "file": "assets/npc/inuit.png",
+      "size": "1024x1024",
+      "format": "png",
+      "tier": "paid",
+      "description": "冰雪素材：因纽特村民"
+    },
+    {
+      "id": "ice_npc_queen",
+      "name": "冰之女王",
+      "category": "npc",
+      "tags": [
+        "冰之女王",
+        "npc",
+        "winter"
+      ],
+      "file": "assets/npc/ice_queen.png",
+      "size": "1024x1024",
+      "format": "png",
+      "tier": "paid",
+      "description": "冰雪素材：冰之女王"
+    },
+    {
+      "id": "ice_npc_snow_girl",
+      "name": "雪地女孩",
+      "category": "npc",
+      "tags": [
+        "雪地女孩",
+        "npc",
+        "winter"
+      ],
+      "file": "assets/npc/snow_girl.png",
+      "size": "1024x1024",
+      "format": "png",
+      "tier": "paid",
+      "description": "冰雪素材：雪地女孩"
+    },
+    {
+      "id": "ice_npc_crystal_merchant",
+      "name": "冰晶商人",
+      "category": "npc",
+      "tags": [
+        "冰晶商人",
+        "npc",
+        "winter"
+      ],
+      "file": "assets/npc/ice_crystal_merchant.png",
+      "size": "1024x1024",
+      "format": "png",
+      "tier": "paid",
+      "description": "冰雪素材：冰晶商人"
+    },
+    {
+      "id": "ice_npc_fox_girl",
+      "name": "白狐少女",
+      "category": "npc",
+      "tags": [
+        "白狐少女",
+        "npc",
+        "winter"
+      ],
+      "file": "assets/npc/white_fox_girl.png",
+      "size": "1024x1024",
+      "format": "png",
+      "tier": "paid",
+      "description": "冰雪素材：白狐少女"
+    },
+    {
+      "id": "ice_monster_ice_slime",
+      "name": "冰史莱姆",
+      "category": "monsters",
+      "tags": [
+        "冰史莱姆",
+        "monsters",
+        "winter"
+      ],
+      "file": "assets/monsters/ice_slime.png",
+      "size": "1024x1024",
+      "format": "png",
+      "tier": "paid",
+      "description": "冰雪素材：冰史莱姆"
+    },
+    {
+      "id": "ice_monster_snow_golem",
+      "name": "雪人怪",
+      "category": "monsters",
+      "tags": [
+        "雪人怪",
+        "monsters",
+        "winter"
+      ],
+      "file": "assets/monsters/snow_golem.png",
+      "size": "1024x1024",
+      "format": "png",
+      "tier": "paid",
+      "description": "冰雪素材：雪人怪"
+    },
+    {
+      "id": "ice_monster_penguin",
+      "name": "企鹅战士",
+      "category": "monsters",
+      "tags": [
+        "企鹅战士",
+        "monsters",
+        "winter"
+      ],
+      "file": "assets/monsters/penguin_warrior.png",
+      "size": "1024x1024",
+      "format": "png",
+      "tier": "paid",
+      "description": "冰雪素材：企鹅战士"
+    },
+    {
+      "id": "ice_monster_ice_bat",
+      "name": "冰蝙蝠",
+      "category": "monsters",
+      "tags": [
+        "冰蝙蝠",
+        "monsters",
+        "winter"
+      ],
+      "file": "assets/monsters/ice_bat.png",
+      "size": "1024x1024",
+      "format": "png",
+      "tier": "paid",
+      "description": "冰雪素材：冰蝙蝠"
+    },
+    {
+      "id": "ice_monster_snow_wolf",
+      "name": "雪狼",
+      "category": "monsters",
+      "tags": [
+        "雪狼",
+        "monsters",
+        "winter"
+      ],
+      "file": "assets/monsters/snow_wolf.png",
+      "size": "1024x1024",
+      "format": "png",
+      "tier": "paid",
+      "description": "冰雪素材：雪狼"
+    },
+    {
+      "id": "ice_monster_white_bear",
+      "name": "白熊",
+      "category": "monsters",
+      "tags": [
+        "白熊",
+        "monsters",
+        "winter"
+      ],
+      "file": "assets/monsters/white_bear.png",
+      "size": "1024x1024",
+      "format": "png",
+      "tier": "paid",
+      "description": "冰雪素材：白熊"
+    },
+    {
+      "id": "ice_monster_ice_sprite",
+      "name": "冰精灵",
+      "category": "monsters",
+      "tags": [
+        "冰精灵",
+        "monsters",
+        "winter"
+      ],
+      "file": "assets/monsters/ice_sprite.png",
+      "size": "1024x1024",
+      "format": "png",
+      "tier": "paid",
+      "description": "冰雪素材：冰精灵"
+    },
+    {
+      "id": "ice_monster_snow_rabbit",
+      "name": "雪兔",
+      "category": "monsters",
+      "tags": [
+        "雪兔",
+        "monsters",
+        "winter"
+      ],
+      "file": "assets/monsters/snow_rabbit.png",
+      "size": "1024x1024",
+      "format": "png",
+      "tier": "paid",
+      "description": "冰雪素材：雪兔"
+    },
+    {
+      "id": "ice_monster_ice_hedgehog",
+      "name": "冰刺猬",
+      "category": "monsters",
+      "tags": [
+        "冰刺猬",
+        "monsters",
+        "winter"
+      ],
+      "file": "assets/monsters/ice_hedgehog.png",
+      "size": "1024x1024",
+      "format": "png",
+      "tier": "paid",
+      "description": "冰雪素材：冰刺猬"
+    },
+    {
+      "id": "ice_monster_snowy_owl",
+      "name": "雪枭",
+      "category": "monsters",
+      "tags": [
+        "雪枭",
+        "monsters",
+        "winter"
+      ],
+      "file": "assets/monsters/snowy_owl.png",
+      "size": "1024x1024",
+      "format": "png",
+      "tier": "paid",
+      "description": "冰雪素材：雪枭"
+    },
+    {
+      "id": "ice_tileset_ice",
+      "name": "冰面",
+      "category": "tileset",
+      "tags": [
+        "冰面",
+        "tileset",
+        "winter"
+      ],
+      "file": "assets/tileset/ice.png",
+      "size": "1024x1024",
+      "format": "png",
+      "tier": "paid",
+      "description": "冰雪素材：冰面"
+    },
+    {
+      "id": "ice_tileset_frozen_soil",
+      "name": "冻土",
+      "category": "tileset",
+      "tags": [
+        "冻土",
+        "tileset",
+        "winter"
+      ],
+      "file": "assets/tileset/frozen_soil.png",
+      "size": "1024x1024",
+      "format": "png",
+      "tier": "paid",
+      "description": "冰雪素材：冻土"
+    },
+    {
+      "id": "ice_tileset_ice_brick",
+      "name": "冰砖墙",
+      "category": "tileset",
+      "tags": [
+        "冰砖墙",
+        "tileset",
+        "winter"
+      ],
+      "file": "assets/tileset/ice_brick.png",
+      "size": "1024x1024",
+      "format": "png",
+      "tier": "paid",
+      "description": "冰雪素材：冰砖墙"
+    },
+    {
+      "id": "ice_tileset_snowdrift",
+      "name": "雪堆",
+      "category": "tileset",
+      "tags": [
+        "雪堆",
+        "tileset",
+        "winter"
+      ],
+      "file": "assets/tileset/snowdrift.png",
+      "size": "1024x1024",
+      "format": "png",
+      "tier": "paid",
+      "description": "冰雪素材：雪堆"
+    },
+    {
+      "id": "ice_tileset_crystal_floor",
+      "name": "冰晶地面",
+      "category": "tileset",
+      "tags": [
+        "冰晶地面",
+        "tileset",
+        "winter"
+      ],
+      "file": "assets/tileset/ice_crystal_floor.png",
+      "size": "1024x1024",
+      "format": "png",
+      "tier": "paid",
+      "description": "冰雪素材：冰晶地面"
+    },
+    {
+      "id": "ice_tileset_glacier",
+      "name": "冰川裂缝",
+      "category": "tileset",
+      "tags": [
+        "冰川裂缝",
+        "tileset",
+        "winter"
+      ],
+      "file": "assets/tileset/glacier.png",
+      "size": "1024x1024",
+      "format": "png",
+      "tier": "paid",
+      "description": "冰雪素材：冰川裂缝"
+    },
+    {
+      "id": "ice_tileset_frozen_lake",
+      "name": "冰湖",
+      "category": "tileset",
+      "tags": [
+        "冰湖",
+        "tileset",
+        "winter"
+      ],
+      "file": "assets/tileset/frozen_lake.png",
+      "size": "1024x1024",
+      "format": "png",
+      "tier": "paid",
+      "description": "冰雪素材：冰湖"
+    },
+    {
+      "id": "ice_tileset_pine_floor",
+      "name": "雪松针叶地",
+      "category": "tileset",
+      "tags": [
+        "雪松针叶地",
+        "tileset",
+        "winter"
+      ],
+      "file": "assets/tileset/pine_floor.png",
+      "size": "1024x1024",
+      "format": "png",
+      "tier": "paid",
+      "description": "冰雪素材：雪松针叶地"
+    },
+    {
+      "id": "ice_tileset_icicle",
+      "name": "冰柱墙",
+      "category": "tileset",
+      "tags": [
+        "冰柱墙",
+        "tileset",
+        "winter"
+      ],
+      "file": "assets/tileset/icicle.png",
+      "size": "1024x1024",
+      "format": "png",
+      "tier": "paid",
+      "description": "冰雪素材：冰柱墙"
+    },
+    {
+      "id": "ice_building_igloo",
+      "name": "冰屋",
+      "category": "building",
+      "tags": [
+        "冰屋",
+        "building",
+        "winter"
+      ],
+      "file": "assets/building/igloo.png",
+      "size": "1024x1024",
+      "format": "png",
+      "tier": "paid",
+      "description": "冰雪素材：冰屋"
+    },
+    {
+      "id": "ice_building_snow_castle",
+      "name": "雪城堡",
+      "category": "building",
+      "tags": [
+        "雪城堡",
+        "building",
+        "winter"
+      ],
+      "file": "assets/building/snow_castle.png",
+      "size": "1024x1024",
+      "format": "png",
+      "tier": "paid",
+      "description": "冰雪素材：雪城堡"
+    },
+    {
+      "id": "ice_decor_crystal",
+      "name": "冰晶簇",
+      "category": "decor",
+      "tags": [
+        "冰晶簇",
+        "decor",
+        "winter"
+      ],
+      "file": "assets/decor/ice_crystal_cluster.png",
+      "size": "1024x1024",
+      "format": "png",
+      "tier": "paid",
+      "description": "冰雪素材：冰晶簇"
+    },
+    {
+      "id": "ice_decor_snow_pine",
+      "name": "雪松",
+      "category": "decor",
+      "tags": [
+        "雪松",
+        "decor",
+        "winter"
+      ],
+      "file": "assets/decor/snow_pine.png",
+      "size": "1024x1024",
+      "format": "png",
+      "tier": "paid",
+      "description": "冰雪素材：雪松"
+    },
+    {
+      "id": "ice_monster_ice_snake",
+      "name": "冰蛇",
+      "category": "monsters",
+      "tags": [
+        "冰蛇",
+        "monsters",
+        "winter"
+      ],
+      "file": "assets/monsters/ice_snake.png",
+      "size": "1024x1024",
+      "format": "png",
+      "tier": "paid",
+      "description": "冰雪素材：冰蛇"
+    },
+    {
+      "id": "ice_monster_snow_fox",
+      "name": "雪狐",
+      "category": "monsters",
+      "tags": [
+        "雪狐",
+        "monsters",
+        "winter"
+      ],
+      "file": "assets/monsters/snow_fox.png",
+      "size": "1024x1024",
+      "format": "png",
+      "tier": "paid",
+      "description": "冰雪素材：雪狐"
+    },
+    {
+      "id": "ice_monster_crystal_golem",
+      "name": "冰晶怪",
+      "category": "monsters",
+      "tags": [
+        "冰晶怪",
+        "monsters",
+        "winter"
+      ],
+      "file": "assets/monsters/ice_crystal_golem.png",
+      "size": "1024x1024",
+      "format": "png",
+      "tier": "paid",
+      "description": "冰雪素材：冰晶怪"
+    },
+    {
+      "id": "ice_monster_snow_worm",
+      "name": "雪虫",
+      "category": "monsters",
+      "tags": [
+        "雪虫",
+        "monsters",
+        "winter"
+      ],
+      "file": "assets/monsters/snow_worm.png",
+      "size": "1024x1024",
+      "format": "png",
+      "tier": "paid",
+      "description": "冰雪素材：雪虫"
+    },
+    {
+      "id": "ice_monster_frost_giant",
+      "name": "冰霜巨人",
+      "category": "monsters",
+      "tags": [
+        "冰霜巨人",
+        "monsters",
+        "winter"
+      ],
+      "file": "assets/monsters/frost_giant.png",
+      "size": "1024x1024",
+      "format": "png",
+      "tier": "paid",
+      "description": "冰雪素材：冰霜巨人"
+    },
+    {
+      "id": "ice_monster_snow_queen",
+      "name": "雪之女王",
+      "category": "monsters",
+      "tags": [
+        "雪之女王",
+        "monsters",
+        "winter"
+      ],
+      "file": "assets/monsters/snow_queen.png",
+      "size": "1024x1024",
+      "format": "png",
+      "tier": "paid",
+      "description": "冰雪素材：雪之女王"
+    },
+    {
+      "id": "ice_tileset_snow",
+      "name": "雪地",
+      "category": "tileset",
+      "tags": [
+        "雪地",
+        "tileset",
+        "winter"
+      ],
+      "file": "assets/tileset/snow.png",
+      "size": "1024x1024",
+      "format": "png",
+      "tier": "paid",
+      "description": "冰雪素材：雪地"
+    }
+  ]
+}
